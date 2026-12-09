@@ -1,6 +1,7 @@
 ---
 name: deep-code-review
-description: Deep code review by three parallel reviewer subagents (quality, implementation, simplification), every finding verified against the code. Use whenever code needs a review - a diff, a branch, or freshly written or refactored code.
+description: Deep code review by three parallel reviewer subagents (quality, implementation, simplification), every finding verified against the code.
+disable-model-invocation: true
 ---
 
 # Deep code review
