@@ -29,11 +29,7 @@ Code reads without comments by default: names, types and structure carry the int
 - Prefer functional array methods (flatMap, filter, map) over for loops; use type guards on filter to maintain type inference downstream
 - Prefer guard clauses over nested conditionals
 - Prefer arrow functions over `function` keyword
-- Reducing unnecessary complexity and nesting
-- Eliminating redundant code and abstractions
-- Improving readability through clear variable and function names
-- Consolidating related logic
-- IMPORTANT: Avoid nested ternary operators - for multiple conditions use `match` from ts-pattern when the project depends on it, otherwise a `switch` or early returns
+- A ternary holds two outcomes only: for three or more branches use `match` from ts-pattern when the project depends on it, otherwise a `switch` or early returns
 - Choose clarity over brevity - explicit code is often better than overly compact code
 
 ### Type Safety
@@ -58,7 +54,6 @@ Derive types from the data that produces them (`keyof typeof`, `ReturnType<typeo
 
 ### Naming
 
-Maintain consistent naming conventions
 Prefer single word names for variables and functions. Use multiple words only when one word is ambiguous in its scope.
 
 ```ts
@@ -114,11 +109,4 @@ const foo = () => {
 };
 ```
 
-**Maintain Balance**: Avoid over-simplification that could:
-
-- Reduce code clarity or maintainability
-- Create overly clever solutions that are hard to understand
-- Combine too many concerns into single functions or components
-- Remove helpful abstractions that improve code organization
-- Prioritize "fewer lines" over readability (e.g., nested ternaries, dense one-liners)
-- Make the code harder to debug or extend
+**Balance**: the rules above shorten code only while it stays as easy to read, debug and extend. A function holds one concern, an abstraction that organizes the code stays, and a one-liner too dense to read at a glance is split.
