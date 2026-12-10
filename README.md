@@ -47,7 +47,7 @@ This route installs skills only. The `ts-coding` bundle is a plugin, so pick its
 | `ts-coding` | Bundle. Installs `ts-code-style`, `code-comments`, `karpathy-guidelines` and `deep-code-review`. |
 | `ts-code-style` | Opinionated TypeScript/JavaScript code style guide. |
 | `karpathy-guidelines` | Behavioral guidelines that reduce common LLM coding mistakes. |
-| `deep-code-review` | Code review by three parallel reviewer subagents, every finding verified against the code. |
+| `deep-code-review` | Code review by three parallel reviewer subagents, every finding verified against the code. Runs only when you invoke it. |
 | `code-comments` | Keeps code comments to a minimum: classifies each one and keeps only decision records. |
 | `react-code-style` | Recommendations for writing React code: derived state, Effects, re-renders and memoization. |
 | `neverthrow` | Project convention for error handling with [neverthrow](https://github.com/supermacro/neverthrow). |
